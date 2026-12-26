@@ -1,0 +1,13 @@
+:root{--bg:#050718;--panel:#0d1230;--line:#252c5c;--text:#eef0ff;--mute:#a5abd4;--violet:#8b5cf6;--blue:#3b82f6;--cyan:#22d3ee;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Sora,system-ui,sans-serif}
+header,footer,main{max-width:1000px;margin:auto;padding:16px}header,nav,footer{flex-wrap:wrap;display:flex;gap:18px;justify-content:space-between;align-items:center}footer{justify-content:start}
+a{color:var(--cyan);text-decoration:none}.logo{font-weight:800;color:var(--text);letter-spacing:.04em}
+h1{font-size:clamp(2rem,7vw,3.6rem);line-height:1.1;margin:32px 0 12px}p{color:var(--mute)}
+input,textarea,select,button{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px;width:100%;margin:6px 0}
+textarea{min-height:150px}input[type=checkbox]{width:auto}
+button{width:auto;margin-right:8px;cursor:pointer;background:linear-gradient(90deg,var(--violet),var(--blue));border:0;font-weight:600}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:0 24px}
+.grid a{display:block;padding:16px 0;border-bottom:1px solid var(--line);color:var(--text);transition:.2s}
+.grid a:hover{border-color:var(--cyan);box-shadow:0 8px 16px -12px var(--cyan)}.grid small{display:block;color:var(--mute)}
+pre{background:var(--panel);padding:14px;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere}img,canvas{max-width:100%}
